@@ -10,4 +10,4 @@ We're planning a quackfest for Sep 24-25 2015, in Cincinnati, OH, USA, as a prec
 Add your name below if you are interested in attending.
 * Shaun McCance
 * Ekaterina Gerasimova
-
+* David King
