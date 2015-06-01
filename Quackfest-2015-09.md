@@ -11,3 +11,4 @@ Add your name below if you are interested in attending.
 * Shaun McCance
 * Ekaterina Gerasimova
 * David King
+* Petr Kovar
